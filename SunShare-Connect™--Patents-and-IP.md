@@ -1,5 +1,7 @@
 # SunShare IP Vault™
 
+This page serves as a public timestamp and disclosure ledger for the novel, protectable intellectual property emerging from the SunShare Connect™ initiative. These concepts blend solar energy, digital infrastructure, atmospheric water capture, and system modularity into deployable, revenue-generating micro-utilities. By publicly recording them here, we assert conceptual authorship and transparency while preparing for potential provisional patent filings.
+
 **Last Updated:** June 5, 2025  
 **Status:** Conceptual Disclosures — Provisional Patent-Eligible Concepts  
 **Purpose:** Public timestamped disclosure of original, novel, and functional inventions developed under the SunShare Connect™ Initiative. These disclosures serve as intellectual property markers and may be used for provisional patent filing, licensing, or defensive publication.
