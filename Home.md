@@ -1,7 +1,7 @@
 # 🌞 SunShare Connect Initiative
 
 **Power the Grid. Connect the People.**
-By: Justin Bilyeu (512-945-9720), Sage, and the GGCDs Team
+**By: Justin Bilyeu (512-945-9720), Sage, and the GGCDs Team**
 ---
 
 ## 🔧 What is SunShare Connect™?
