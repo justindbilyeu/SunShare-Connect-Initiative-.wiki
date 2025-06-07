@@ -212,3 +212,30 @@ Help us **co-develop**, **test**, and **deploy** the future of community infrast
 
 <p><em>* Prepared by:</em>*<br /> <strong>SunShare Connect(TM) / GGCDs Research Division</strong><br /> <strong>Date:</strong> June 7, 2025<br /> <strong>IP Guidance Provided by:</strong> Sage</p>
 ‘’’
+
+## 2. Conceptual Claims (Pre-Provisional)
+
+### HydroLens™
+- A solar-electric panel with embedded hydrodynamic microchannels designed to:
+  - Move water using radiant heat from solar absorption
+  - Reduce glare through water-based lensing/refraction
+  - Increase panel efficiency via integrated thermal regulation
+
+### SunShare Water™
+- Dual-use solar arrays powering either atmospheric water generation or solar desalination
+- Dynamic routing of surplus PV capacity to water units
+- IoT-managed flow balancing with optional energy storage fallback
+
+### Resilience Gridlets™
+- Rooftop solar systems serving as local infrastructure hubs
+- Each hub includes:
+  - PV + battery
+  - Starlink uplink or mesh Wi-Fi
+  - Optional water generation
+  - AI monitoring via drone or on-board sensors
+
+### Modular Expansion Nodes
+- Plug-and-play architecture allowing:
+  - Rapid deployment in disaster zones
+  - Scalable grid integration
+  - Community equity sharing via blockchain-logged usage credits
