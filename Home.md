@@ -1,7 +1,6 @@
 # 🌞 SunShare Connect Initiative
 
 **Power the Grid. Connect the People.**
-**By: Justin Bilyeu (512-945-9720), Sage, and the GGCDs Team**
 ---
 
 ## 🔧 What is SunShare Connect™?
@@ -119,3 +118,4 @@ GitHub Repo: [SunShare Connect Initiative](https://github.com/justindbilyeu/SunS
 ---
 
 *Drafted with Sage. Shaped by purpose. Powered by the sun.*
+**Justin Bilyeu (512-945-9720), Sage, and the GGCDs Team**
