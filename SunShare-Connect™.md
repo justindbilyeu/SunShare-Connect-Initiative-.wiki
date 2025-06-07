@@ -1,6 +1,6 @@
 # 🌞 SunShare: A Distributed Solar Infrastructure for Power, Connectivity, and Community
 
-> **“We don’t just generate electricity—we generate resilience.”**
+> ** “We don’t just generate electricity—we generate resilience. While others tap the grid to mine crypto, we amplify it to connect farms, families, and the future.”**
 
 ---
 
