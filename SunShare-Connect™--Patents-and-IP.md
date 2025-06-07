@@ -8,6 +8,13 @@ This page serves as a public timestamp and disclosure ledger for the novel, prot
 
 ---
 
+## 1. Summary of IP Domains
+
+- **HydroLens™** – Solar panels incorporating internal water channels to capture radiant heat and refracted light for both energy and water movement, and potential anti-glare polarization.
+- **SunShare Water™** – Modular AWG and desalination integration using surplus solar capacity and IoT flow control.
+- **SunShare WiFi™** – Distributed Wi-Fi via rooftop solar deployments, combining solar + Starlink or mesh backhaul systems.
+- **Resilience Gridlets™** – Deployable micro-infrastructure combining solar, storage, and communication nodes to serve airports, hospitals, schools, and farms.
+
 ## 🌞 1. SunShare HydroLens™
 
 **Claim:** A dual-pane solar panel structure that uses internal water flow for both radiant heat harvesting and optical refraction control.
