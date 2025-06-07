@@ -1,7 +1,3 @@
-Okay, here is your content formatted as a GitHub Wiki page in Markdown.
-I've used appropriate headings, bolding, lists, and a table to make it clear and easy to read.
-# SunShare Connect Initiative – Main Wiki
-
 Welcome to the official documentation and collaboration hub for SunShare Connect™, a visionary solar infrastructure initiative designed to democratize clean energy access, empower communities, and reinforce the resilience of America’s energy grid—starting in Texas.
 
 ---
