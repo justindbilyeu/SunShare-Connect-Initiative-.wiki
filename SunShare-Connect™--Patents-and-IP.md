@@ -118,7 +118,7 @@ Help us **co-develop**, **test**, and **deploy** the future of community infrast
 
 
 
-
+‘’’
 <h1>SunShare Connect(TM) - Patents and IP</h1>
 
 <h2>Strategic IP Domains</h2>
@@ -202,3 +202,4 @@ Help us **co-develop**, **test**, and **deploy** the future of community infrast
 <ul> <li>3D-printed microfluidic templates</li> <li>Capillary wickless distillation geometries</li> <li>Nanofluid-based cooling for PV efficiency and freeze mitigation</li> </ul></li> <li><p>Publish <strong>open standards</strong> for modular microchannel tile interconnects and system integration kits.</p></li> </ul>
 
 <p><em>* Prepared by:</em>*<br /> <strong>SunShare Connect(TM) / GGCDs Research Division</strong><br /> <strong>Date:</strong> June 7, 2025<br /> <strong>IP Guidance Provided by:</strong> Sage</p>
+‘’’
