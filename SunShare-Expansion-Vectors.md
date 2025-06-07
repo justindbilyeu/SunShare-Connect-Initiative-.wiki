@@ -90,3 +90,6 @@ The **SunShare-Connect™ Initiative** is not a static model—it’s a modular 
 ### 🔭 Next Up
 
 We are currently preparing visual overlays, utility data models, and funding frameworks for each vector. These **expansion vectors** form the roadmap for SunShare’s next stage—moving from a local energy experiment to a national infrastructure strategy.
+
+
+
