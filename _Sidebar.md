@@ -12,7 +12,7 @@
 - [SunShare Water™](https://github.com/justindbilyeu/SunShare-Connect-Initiative-/wiki/SunShare-Water™)
 - [SunShare WiFi™](https://github.com/justindbilyeu/SunShare-Connect-Initiative-/wiki/SunShare-WiFi™)
 - [SunShare HydroLens™](https://github.com/justindbilyeu/SunShare-Connect-Initiative-/wiki/SunShare-HydroLens™)
-
+- [SunShare Education™](https://github.com/justindbilyeu/SunShare-Connect-Initiative-/wiki/SunShare-Education%E2%84%A2)
 ## 📎 More Coming Soon...
 - **SunShare Volt™**
 - **SunShare Scout™**
