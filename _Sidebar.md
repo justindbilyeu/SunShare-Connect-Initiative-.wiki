@@ -3,7 +3,7 @@
 ## 🌞 Core Pages
 - [SunShare Connect™](https://github.com/justindbilyeu/SunShare-Connect-Initiative-/wiki/SunShare-Connect™)
 - [SunShare Core Stack](https://github.com/justindbilyeu/SunShare-Connect-Initiative-/wiki/SunShare-Core-Stack)
-
+- [SunShare MSSC Node](https://github.com/justindbilyeu/SunShare-Connect-Initiative-/wiki/SunShare-MSSC-Node%E2%84%A2)
 ## 🚀 Expansion Strategy
 - [Expansion Vectors](https://github.com/justindbilyeu/SunShare-Connect-Initiative-/wiki/SunShare-Expansion-Vectors)
 - [Phase II Expansion](https://github.com/justindbilyeu/SunShare-Connect-Initiative-/wiki/SunShare-Expansion-Vectors:-Phase-II)
