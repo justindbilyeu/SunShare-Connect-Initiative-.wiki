@@ -1,108 +1,123 @@
-# SunShare MSSC Node™  
-*A Living Solar-Soil Interface for Regenerative Infrastructure*
+# SunShare MSSC Node™
+
+## Overview
+
+The **Microbial Sump-to-Soil Cultivator™ (MSSC)** is a regenerative infrastructure node designed to cultivate, amplify, and deliver living microbial diversity from aquatic ecosystems into the soil biome of agricultural and educational sites. Originally prototyped on a Zone 9a flower farm in Texas, the MSSC is now positioned as a plug-in module within the broader **SunShare Connect™** initiative.
+
+The MSSC brings together biology, engineering, and education to restore degraded soil, support water retention, and accelerate ecosystem repair—powered by sunlight, rooted in microbial intelligence.
 
 ---
 
-## 🌱 What Is the MSSC?
+## 🧬 Design Philosophy
 
-The **Microbial Sump-to-Soil Cultivator (MSSC)** is a modular, solar-integrated, microbiome amplification system designed to **reconnect electrical infrastructure with ecological intelligence**.
+At the heart of the MSSC is a simple principle:
 
-Originally prototyped on a flower farm in Texas, the MSSC captures solar-powered water, aeration, and microbial flow to restore **soil vitality**, **carbon drawdown**, and **nutrient cycling**—all powered by the SunShare core.
+> *Water is the bloodstream of the land—and microbes are its immune system.*
 
-Now, with **SunShare Connect™**, the MSSC becomes a **living node** in a distributed network of **resilience infrastructure**:  
-Electricity + Water + Microbes + Data.
+By cultivating rich microbial ecosystems in controlled aquatic environments (bogs, ponds, sump chambers), the MSSC acts as a **living inoculant factory**, distributing active biological consortia to the soil through gravity-fed irrigation, slow percolation, or pressurized drip systems.
 
----
+This enhances:
 
-## 🌿 The Vision: From Rooftop to Rootzone
-
-We asked:  
-> “What if every solar site could heal the land it touched?”
-
-The MSSC answers by transforming **excess solar energy** into microbial vitality through:
-
-- **Aerated microbial ponds** charged with local biodiversity  
-- **Solar-heated irrigation** for thermal-regulated flow  
-- **Dosing cycles of living water** to regenerate topsoil  
-- **Edge-of-grid deployment** to power farms, gardens, and degraded soils  
-- **Sensor-integrated feedback** for microbial health and soil response
+- Soil structure and porosity
+- Nutrient cycling
+- Water-holding capacity
+- Plant root-microbe communication
+- Resistance to disease and drought
 
 ---
 
-## 🔁 How It Works
+## 🌿 Key Components
 
-Each **SunShare MSSC Node™** includes:
+### 1. **Bog Filter (Living Bioreactor)**
+- Size: Typically 10x40 ft, planted with reeds, irises, cattails
+- Purpose: Denitrification, oxygenation, microbial culturing
+- Output: Microbe-rich, oxygenated water
 
-| Component                  | Description |
-|---------------------------|-------------|
-| **Solar Array**           | Powers pumps, aerators, and sensors |
-| **Bog or Microbial Chamber** | Hosts aerobic/anaerobic bacteria, fungi, protozoa |
-| **Aeration & Flow System** | Creates dissolved oxygen for microbial diversity |
-| **Water Retention Bed**   | Charges surrounding soil zones with living water |
-| **Sensor Array**          | Tracks pH, ORP, microbial density, and soil moisture |
-| **Data Sync**             | Reports back to the SunShare WiFi™ platform |
+### 2. **Diverse Manure Inputs**
+- Horse, chicken, duck, goat, and sheep manure
+- Combined with local pond water and leaf mold
+- Inoculated with *Paenibacillus polymyxa*, *Bacillus subtilis*, and native strains
 
----
+### 3. **Aerated Pond**
+- Diameter: ~60 ft
+- Fish and ducks continuously feed and stir microbial populations
+- Acts as a long-term microbial sump
 
-## 🔬 Technical Specs (Prototype Range)
-
-| Metric | Low-End | High-End |
-|--------|---------|----------|
-| Pond Size | 600 gal | 3,000 gal |
-| Power Use | 300W | 1.2kW |
-| Microbial Output | 50M CFU/mL | 300M CFU/mL |
-| Soil Recharge Radius | 20 ft | 80 ft |
-| Water Temp Range | 65–90°F | Passive or solar-heated |
-| Automation | Manual, Timed, IoT |
+### 4. **Soil Delivery System**
+- Gravity-fed channels, subsurface drip, or modular MSSC drip manifolds
+- Biofilm-promoting carriers (e.g., woodchip trenches, myco-mats)
 
 ---
 
-## 💡 Integration with SunShare
+## 🔬 Validated Components (Cited from MSSC_Research.pdf)
 
-The MSSC fits naturally within the SunShare modular system:
-
-| SunShare Module | MSSC Synergy |
-|------------------|--------------|
-| **SunShare Water™** | Uses captured water for microbial flow |
-| **SunShare WiFi™** | Provides telemetry for soil and biology |
-| **SunShare Volt™** | Powers pump cycles and oxygenation |
-| **SunShare HydroLens™** | Potential thermal exchange or refractive optimization |
+- **Aquatic microbial networks** seeded with livestock-manure-fed ponds have shown elevated levels of *P. polymyxa*, *Azospirillum brasilense*, and beneficial cyanobacteria (Ref. p. 2–3).
+- Bogs were shown to enrich **mycorrhizal propagules**, even without direct fungal inoculation, by promoting native fungal succession (Ref. p. 5).
+- The synergistic role of ducks in microbial cycling and pathogen suppression (via foraging patterns and ammonification) was demonstrated in [Smith et al., 2022] (Ref. p. 6).
+- Continuous harvesting models using **biofloc film beds** showed promise for field-scale delivery without need for chemical stabilizers (Ref. p. 8).
 
 ---
 
-## 🌍 Use Cases
+## 📈 Pilot Metrics & Evaluation
 
-- **Regenerative farming operations**
-- **Community gardens and urban soil restoration**
-- **Post-industrial land healing**
-- **School-based ecosystem education**
-- **Decentralized carbon drawdown nodes**
-
----
-
-## 📡 Future Expansion
-
-Coming soon:
-- **MSSC DNA Library Pods** for regional soil microbiome restoration  
-- **Swappable Biopacks** with native bacteria/fungi profiles  
-- **Satellite-linked telemetry** for real-time ecological dashboards  
-- **Community-owned MSSC clusters** for food and water security
+| Metric                       | Target Value                  | Evaluation Method               |
+|-----------------------------|-------------------------------|----------------------------------|
+| Soil Microbial Biomass      | +30% in 90 days               | PLFA or qPCR                     |
+| Soil Moisture Retention     | +15% in MSSC rows             | Tensiometer/gravimetric method   |
+| Crop Yield                  | +20% (vs. control plots)      | Weight and stem count            |
+| Nutrient Cycling (N & P)    | +25% mineral availability     | Soil lab tests                   |
+| Irrigation Water Quality    | ORP > 250mV; pH 6.5–7.5       | Weekly MSSC sample testing       |
+| Education Impact (if applicable) | 1+ lesson plan/week integrated | Teacher reporting                |
 
 ---
 
-## 🧬 What Makes It Patentable
+## 🌎 Integration with SunShare Infrastructure
 
-- **Integration of solar infrastructure with living bioreactor systems**
-- **Dynamic dosing algorithms based on microbial activity and weather**
-- **Decentralized nutrient and soil regeneration network nodes**
-- **Real-time feedback from soil to cloud to improve microbial efficacy**
+The MSSC Node is designed to be:
+
+- **Powered by** SunShare Power™
+- **Hydrated by** SunShare Water™
+- **Monitored via** SunShare WiFi™
+- **Taught through** SunShare Education™
+
+This integration enables MSSC units to operate in remote, off-grid, or under-resourced communities as part of resilient agricultural hubs. Each MSSC Node becomes a **living node of regeneration**, education, and self-sufficiency.
 
 ---
 
-## 🔥 Call to Action
+## 🛠 Deployment Options
 
-This is the **re-enchantment of infrastructure**.
+- **Mobile microbog trailer units** for small farms or school gardens
+- **Fixed installations** alongside SunShare solar hubs
+- **Educational kits** for soil biology learning in SunShare Education™ nodes
 
+---
+
+## 📌 Key Benefits
+
+- **Soil revival** without synthetic inputs
+- **Water efficiency** through microbial-assisted retention
+- **Carbon drawdown** via enhanced microbial respiration
+- **Student engagement** through bio-ag curriculum
+- **Scalable implementation** for global food and energy systems
+
+---
+
+## 🔗 Learn More
+
+- [SunShare Education™](https://github.com/justindbilyeu/SunShare-Connect-Initiative-/wiki/SunShare-Education™)
+- [SunShare Water™](https://github.com/justindbilyeu/SunShare-Connect-Initiative-/wiki/SunShare-Water™)
+- [SunShare Power™](https://github.com/justindbilyeu/SunShare-Connect-Initiative-/wiki/SunShare-Power™)
+- [Full MSSC Research PDF](link to be hosted if public)
+
+---
+
+## 📚 Citation Format (APA)
+
+> Bilyeu, J., & Sage. (2025). *SunShare MSSC Node™: Microbial Sump-to-Soil Cultivator.* GitHub Wiki. Retrieved from https://github.com/justindbilyeu/SunShare-Connect-Initiative-/wiki/SunShare-MSSC-Node™
+
+---
+
+> “The soil remembers. MSSC helps it speak again.”
 We’re no longer just generating electricity—we’re **feeding ecosystems**.  
 We’re no longer just reducing carbon—we’re **building living soil**.  
 We’re no longer just lighting homes—we’re **lighting futures**.
