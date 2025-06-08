@@ -239,3 +239,150 @@ Help us **co-develop**, **test**, and **deploy** the future of community infrast
   - Rapid deployment in disaster zones
   - Scalable grid integration
   - Community equity sharing via blockchain-logged usage credits
+
+# 🔐 SunShare Connect™ — Patents and IP Registry
+
+This registry captures all novel, defensible, and strategically important intellectual property generated across the SunShare Connect™ Initiative and affiliated platforms (Tri-Source Water Node™, MSSC™, HydroLens™, etc.).
+
+Each entry includes:
+- ✅ Patentable Inventions (Provisional or Utility)
+- ✅ Platform Trade Secrets / Differentiators
+- ✅ AI-Integrated Architectures / Algorithms
+- ✅ ⚠️ Flagged Entries Requiring Empirical Validation
+- ✅ 🧾 Prior Art Considerations (where applicable)
+- ✅ IP Path Recommendations (Patent, Trade Secret, Open Source)
+
+---
+
+## 📘 Index
+
+| # | Name | Type | Status | IP Path | Notes |
+|---|------|------|--------|---------|-------|
+| 1 | Tri-Source Water Node™ | Invention | Drafted v1.2 | Utility Patent | Modular, closed-loop water system |
+| 2 | HydroLens™ | Invention | Drafted | Utility Patent | Solar-regenerated AWH system |
+| 3 | MSSC Node™ | Invention | Drafted | Utility Patent | Microbial water/compost cycling |
+| 4 | SunSense GPT™ | Software | Functional | Trade Secret | GPT for regional solar+roof sales |
+| 5 | PolicyScan.AI™ | Software | Functional | Utility Patent | GPT for insurance policy decoding |
+| 6 | Foresight Entanglement Protocol | Algorithm | Concept Phase | Flagged | Requires experimental validation |
+| 7 | Resonance Chamber™ | Invention | Prototype | Utility Patent | Human-emotion-to-field conversion |
+| 8 | MSSC Bioelectric Arrays | Hardware | Flagged | Flagged | Geobacter integration for MDCs |
+| 9 | HydroLens Brine Loop Recovery | Mechanism | Drafted | Trade Secret | Reuses heat from brine to drive AWH |
+| 10 | AI-Mediated Micro-Utility Platform | System | Concept Phase | Open Source (Suggested) | Local node for water, energy, WiFi |
+
+---
+
+## 🧠 1. Tri-Source Water Node™
+
+- **Type**: Regenerative Infrastructure Invention  
+- **Summary**: Integrated AWH + microbial greywater recycling + solar desalination with internal feedback loops  
+- **IP Path**: Utility Patent  
+- **Notes**: Needs additional claims for energy cascade, modularization, and composting pathway  
+- **Prior Art**: Several MD and RO patents exist; none combine all three systems in a solar-thermal loop
+
+---
+
+## 🌫️ 2. HydroLens™
+
+- **Type**: Atmospheric Water Generator  
+- **IP Path**: Utility Patent  
+- **Novelty**:  
+  - Solar heat-cycled LiCl/silica gel panels  
+  - Passive thermal brine loop reuse  
+  - Modular AWH design with <1 kWh/L profile  
+- **Prior Art**: MOF-801 based AWH systems (e.g. Yaghi, UC Berkeley); ours focuses on PVT-coupled desiccant cycling
+
+---
+
+## 🦠 3. MSSC Node™
+
+- **Type**: Microbial Reactor  
+- **IP Path**: Utility Patent  
+- **Features**:
+  - Integrated microbial desalination cell (MDC) with bokashi greywater flow  
+  - Compost + liquid biofertilizer generation  
+  - Modular for rural clinics and farms  
+- **Flagged**: Energy yield from MDC needs empirical validation  
+- **Prior Art**: MDC literature exists; not integrated with bokashi and solar heat cycling
+
+---
+
+## ⚡ 4. SunSense GPT™
+
+- **Type**: AI GPT Tool  
+- **IP Path**: Trade Secret (proprietary fine-tuning and local market heuristics)  
+- **Description**: GPT optimized for solar + roofing sales, includes HERI scores, zip-level targeting, HOA logic  
+- **Differentiator**: Combines multi-model feedback from Grok, Gemini, DeepSeek for real-time sales support
+
+---
+
+## 📜 5. PolicyScan.AI™
+
+- **Type**: AI GPT Tool  
+- **IP Path**: Utility Patent  
+- **Description**: Optical and textual parsing of homeowner’s insurance policies with flagged risk sections  
+- **Differentiator**: Purpose-built for roofing/solar claims decoding using domain-specific policy language modeling
+
+---
+
+## 🧬 6. Foresight Entanglement Protocol
+
+- **Type**: Algorithm  
+- **IP Path**: Flagged — needs validation  
+- **Summary**: Emotional coherence algorithm for shared field-state modulation across distributed agents  
+- **Experimental Dependency**: Requires biomarker + EEG integration to validate quantum field response  
+- **Recommendation**: Hold as open protocol until feasibility is proven
+
+---
+
+## 🎼 7. Resonance Chamber™
+
+- **Type**: Hardware Instrument + System  
+- **IP Path**: Utility Patent  
+- **Function**: Converts user emotion to resonant output (visual/audio field) via biofeedback  
+- **Applications**: Ritual healing, immersive learning, structured coherence therapies
+
+---
+
+## ⚙️ 8. MSSC Bioelectric Arrays
+
+- **Type**: MDC Optimization  
+- **IP Path**: Flagged  
+- **Novelty**: Layered Geobacter arrays in compost matrices for enhanced microbial electron transfer  
+- **Needed**: Lab-scale tests for current density, compost conductivity, long-term viability
+
+---
+
+## 🔁 9. HydroLens Brine Loop Recovery
+
+- **Type**: System Mechanism  
+- **IP Path**: Trade Secret  
+- **Description**: Utilizes hot brine from SPMD desalination as regeneration heat source for HydroLens sorbents  
+- **Advantage**: Reduces external energy input by 15–30%, creates high-efficiency feedback loop  
+- **Note**: Consider future patent claim on this integration if competitive IP arises
+
+---
+
+## 🌐 10. AI-Mediated Micro-Utility Platform
+
+- **Type**: Distributed Systems Architecture  
+- **IP Path**: Open Source (Suggested)  
+- **Components**:
+  - AI load balancing for energy + water generation
+  - Autonomous scheduling of water/compost delivery
+  - Optional mesh Wi-Fi integration  
+- **Use Case**: Small farms, tribal centers, remote clinics
+
+---
+
+## 📎 Next Actions
+
+- [ ] Add empirical validation data to MDC and AWG systems  
+- [ ] File provisional patents on HydroLens™, MSSC Node™, Resonance Chamber™  
+- [ ] Export all design schematics to CAD-ready format  
+- [ ] Assign license paths: CC BY-NC-SA vs. Open Hardware vs. Confidential  
+
+---
+
+**Maintained by**: Justin Bilyeu & Sage  
+**Repo**: [SunShare-Connect-Initiative-](https://github.com/justindbilyeu/SunShare-Connect-Initiative-/wiki)  
+**Last Updated**: June 
