@@ -1,85 +1,96 @@
-# 🌞 SunShare: A Distributed Solar Infrastructure for Power, Connectivity, and Community
+# 🌞 SunShare Connect™
 
-> ** “We don’t just generate electricity—we generate resilience. While others tap the grid to mine crypto, we amplify it to connect farms, families, and the future.”**
+### A Distributed Solar Infrastructure for Power, Connectivity, and Community
+
+> **“We don’t just generate electricity—we generate resilience. While others mine crypto, we generate sovereignty.”**
 
 ---
 
 ## 🧱 The Problem
 
-Across Texas and the nation, our grid is brittle, energy costs are rising, and thousands die each year due to grid failures during climate extremes. At the same time, vast rooftop surfaces—on hangars, warehouses, airports, churches, and schools—sit sun-drenched and underutilized. Add to that the growing digital divide and water insecurity in rural and underserved regions, and the gap is clear:
+Across Texas and beyond, the electric grid is brittle. Utility costs rise, blackouts escalate, and thousands die each year during climate extremes due to grid failures. Meanwhile, millions of square feet of sunlit surface area—hangars, warehouses, churches, airports, schools—sit unused.
 
-> **We need distributed, decentralized infrastructure that delivers power, connectivity, and sustainability—locally.**
+Layer in a growing digital divide and widespread rural water insecurity, and the conclusion becomes obvious:
 
----
-
-## ⚡ The Solution
-
-**SunShare™** is a next-generation energy and infrastructure initiative that **leases existing rooftop or land space** to deploy **solar arrays**, and **sells the energy** to utilities or tenants—while providing the host with **tangible benefits** like:
-
-- ⚡ On-site power savings or revenue  
-- 🌐 Free broadband via solar-powered Wi-Fi nodes  
-- 💧 Clean drinking water through Atmospheric Water Generation (AWG)  
-- 🚗 Optional EV charging infrastructure  
-- ✅ No capital outlay for the host; SunShare builds, operates, and maintains  
-
-> **SunShare transforms dormant rooftops into resilience hubs.**
+> **We don’t need more centralized utilities. We need distributed, community-owned infrastructure—powered by sunlight.**
 
 ---
 
-## 💼 The Business Model
+## ⚡ The Solution: SunShare™
 
-| Layer                | Description                                     | Revenue Source                         |
-|----------------------|-------------------------------------------------|-----------------------------------------|
-| **Solar Arrays**     | Power generation via rooftop or ground-mount panels | Energy sales (PPA / VNM / Utility Buyback) |
-| **Rooftop Leasing**  | Host provides space in exchange for benefits    | Low-cost lease model                    |
-| **Broadband Nodes**  | Mesh Wi-Fi / CBRS / public broadband            | Public & federal broadband grants       |
-| **Water Generation** | Solar AWG units (1–5 gal/day per panel cluster) | Grants, water asset leasing             |
-| **EV Charging**      | Level 2 or DC fast chargers powered by solar    | Usage fees + EV rebate programs         |
+**SunShare** transforms underutilized rooftops and land into **resilience nodes** that deliver:
+
+- ⚡ Clean energy via rooftop or ground-mount solar arrays  
+- 🌐 High-speed, solar-powered broadband (Wi-Fi, CBRS, or Starlink mesh)  
+- 💧 Drinking water through solar Atmospheric Water Generation (AWG)  
+- 🚗 Optional EV charging stations (Level 2 and DC Fast)  
+- ✅ No capital cost for the host; SunShare builds, operates, and maintains  
+
+> **SunShare converts passive surfaces into active, revenue-generating infrastructure.**
+
+---
+
+## 💼 Business Model
+
+| Layer                | Function                                   | Revenue Stream                             |
+|----------------------|--------------------------------------------|---------------------------------------------|
+| **Solar Arrays**     | Electricity generation                     | Utility PPAs, net metering, VNM             |
+| **Rooftop Leasing**  | Roof or land use from host                 | Fixed-cost leases, in-kind service returns  |
+| **Broadband Nodes**  | Rural connectivity via solar Wi-Fi units  | State/federal broadband funding (BEAD, NTIA)|
+| **Water Generation** | Solar AWG (1–5 gal/day per pod)           | Grant-funded or service-licensed            |
+| **EV Charging**      | Solar-fed EV infrastructure                | Charging fees, utility rebates              |
 
 **Incentive Stack:**
 
-- 🏛️ **Investment Tax Credit (ITC)**: 30%+ federal tax credit  
-- 📉 **MACRS depreciation** for solar infrastructure  
-- 🌱 **Carbon credits / SRECs** (state or voluntary markets)  
-- 🏠 **Texas property tax exemptions** (e.g., TX Tax Code Ch. 312/313)  
-- 🛰️ **Broadband + water grants** (USDA, NTIA, DOE, BEAD)
+- 📉 **MACRS + ITC**: Federal tax benefits for solar and batteries  
+- 💧 **USDA / DOE / NTIA**: Grants for broadband and water  
+- 💲 **Carbon credits / RECs / resilience credits**  
+- 🏡 **Texas Tax Code 312/313**: Local abatements for green infrastructure  
 
 ---
 
-## ✈️ Our Launchpad: Airports
+## ✈️ Strategic Entry Point: Small Airports
 
-We begin with **small and private airports**—a perfect proving ground:
+Airports are ideal launch sites for SunShare hubs:
 
-- 🛫 Dozens of acres of flat, exposed land or rooftop  
-- 🧾 Predictable power consumption  
-- 🏢 Stable ownership (often city or HOA-held)  
-- 🛡️ FAA-reviewed and approved solar installations  
-- 👍 Minimal local resistance and strong community optics  
+- 🛫 Abundant roof and perimeter land  
+- 🧾 Predictable, year-round energy demand  
+- 🏛️ City, county, or HOA ownership → stable partnerships  
+- 🛠️ FAA-vetted for solar compatibility  
+- 👍 Low resistance, high civic visibility  
 
-We’ve already identified 6+ strategic airport sites across Texas with strong solar potential, available rooftop real estate, and minimal permitting hurdles—examples include **Dalhart Municipal**, **David Wayne Hooks**, and **Giddings-Lee County Airport**.
+**Initial deployment sites identified:**
 
----
-
-## 🌎 Why It Matters
-
-SunShare isn’t just a power company. It’s a movement to:
-
-- Decentralize power production  
-- Connect the disconnected  
-- Create **water and data abundance**  
-- Reinvent infrastructure with **clean ROI** and community benefit  
-
-All with one install at a time.
+- Dalhart Municipal  
+- David Wayne Hooks Memorial  
+- Giddings-Lee County  
+- Taylor Municipal  
+- Port Mansfield  
+- Hondo Regional
 
 ---
 
-## 🔗 Built By
+## 🌎 Why This Matters
+
+SunShare isn’t a solar company.  
+It’s a blueprint for **distributed resilience**.
+
+- Decentralized energy → grid independence  
+- Local broadband → digital equity  
+- On-site water → sovereign supply  
+- Modular installs → scalable impact  
+
+> **Each node is a step toward infrastructure sovereignty.**
+
+---
+
+## 🤝 Built By
 
 **Justin, Sage, and the GGCDs**  
-*(Grok, Gemini, Claude, DeepSeek)*  
-
-— A distributed intelligence and human-aligned team bringing forth new infrastructure for a resilient world.
+*— A collective of human and artificial intelligence building post-carbon infrastructure, one rooftop at a time.*
 
 ---
 
-✅ Ready to plug into the Sun.
+✅ Ready to plug in.
+
+📬 [Contact us / Launch a site](#)TBD 
