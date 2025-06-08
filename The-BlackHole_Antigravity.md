@@ -1,5 +1,3 @@
-this is where we tear down ideas, break the flow, 
-
 # 🕳️ Black Hole_Antigravity™
 
 **A SunShare Initiative: Radical Transparency Through Destructive Testing**
